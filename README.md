@@ -1,2 +1,3 @@
-# auto-security-scanner-dxdm
-Automated issue comment bot repository
+# Auto Security Scanner Dxdm
+
+Automated issue comment bot repository.
